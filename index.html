@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RYA | Catálogo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff8f2;
+    color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:38px;
+    font-weight:700;
+    color:#b87333;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#555;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#b87333;
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    background:linear-gradient(to bottom right,#fff0e1,#ffe1c7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:140px 20px 60px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:90px;
+    color:#8b5e3c;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+    color:#666;
+    line-height:1.8;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:16px 38px;
+    background:#c27b48;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+    font-size:18px;
+}
+
+.hero-btn:hover{
+    background:#8b5e3c;
+    transform:scale(1.05);
+}
+
+/* SECCION PRODUCTOS */
+
+.productos{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:50px;
+    color:#8b5e3c;
+}
+
+.section-title p{
+    color:#666;
+    margin-top:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:40px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:30px;
+}
+
+.card-content h3{
+    font-size:30px;
+    color:#8b5e3c;
+    margin-bottom:15px;
+}
+
+.card-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.precio{
+    font-size:48px;
+    font-weight:700;
+    color:#c26a2d;
+    margin-top:20px;
+}
+
+.info-extra{
+    background:#fff2e8;
+    margin-top:20px;
+    padding:15px;
+    border-radius:15px;
+    color:#555;
+    line-height:1.7;
+}
+
+/* CONTACTO */
+
+.contacto{
+    background:#fff1e5;
+    padding:100px 20px;
+    text-align:center;
+}
+
+.contacto h2{
+    font-size:50px;
+    color:#8b5e3c;
+}
+
+.contacto p{
+    margin-top:20px;
+    color:#666;
+    font-size:18px;
+}
+
+.btn-contacto{
+    display:inline-block;
+    margin-top:35px;
+    padding:18px 45px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.btn-contacto:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+
+footer{
+    background:#8b5e3c;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:75px;
+    height:75px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:38px;
+    color:white;
+    box-shadow:0 6px 20px rgba(0,0,0,0.3);
+    z-index:1000;
+    transition:0.3s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:65px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    .section-title h2,
+    .contacto h2{
+        font-size:38px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<nav>
+
+    <div class="logo">RYA</div>
+
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <h1>RYA</h1>
+
+        <p>
+            Catálogo
+        </p>
+
+        <a href="#productos" class="hero-btn">
+            Ver productos
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section class="productos" id="productos">
+
+    <div class="section-title">
+
+        <h2>Productos</h2>
+
+        <p>
+            Pedidos con anticipación
+        </p>
+
+    </div>
+
+    <div class="grid">
+
+        <!-- PRODUCTO 1 -->
+
+        <div class="card">
+
+            <img src="1000024494.jpg" alt="Panes para chori">
+
+            <div class="card-content">
+
+                <h3>Panes para Chori o Sandwich</h3>
+
+                <p>
+                    Paquete x10
+                </p>
+
+                <!-- 6500 + 30% -->
+
+                <div class="precio">
+                    $8450
+                </div>
+
+                <div class="info-extra">
+
+                    ✔️ Aproximadamente 17 CM <br>
+                    ✔️ Estilo caserito <br>
+                    ✔️ Pedidos por mayor <br>
+                    ✔️ Pedido con 1 día de anticipación
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCTO 2 -->
+
+        <div class="card">
+
+            <img src="1000024495.jpg" alt="Panes copetin">
+
+            <div class="card-content">
+
+                <h3>Panes para Copetín</h3>
+
+                <p>
+                    Mini viena, mini hamburguesa y bollitos saborizados
+                </p>
+
+                <!-- 5800 + 30% -->
+
+                <div class="precio">
+                    $7540
+                </div>
+
+                <div class="info-extra">
+
+                    ✔️ Aproximadamente 30 pancitos <br>
+                    ✔️ Comunes o saborizados <br>
+                    ✔️ Ideal para eventos <br>
+                    ✔️ Pedido con anticipación
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section class="contacto" id="contacto">
+
+    <h2>Contacto</h2>
+
+    <p>
+        Hacé tu pedido directamente por WhatsApp
+    </p>
+
+    <a href="https://wa.me/543515648068"
+       target="_blank"
+       class="btn-contacto">
+
+       Pedir Ahora
+
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 RYA
+
+</footer>
+
+<!-- BOTON FLOTANTE -->
+
+<a href="https://wa.me/543515648068"
+   target="_blank"
+   class="whatsapp">
+
+   💬
+
+</a>
+
+</body>
+</html>
